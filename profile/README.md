@@ -11,6 +11,7 @@ Welcome to the **IBM Confidential Computing** organization on GitHub — formerl
 | [`contract-go`](https://github.com/ibm-hyper-protect/contract-go) | Go library for generating, signing, and encrypting IBM Confidential Computing deployment contracts. |
 | [`contract-cli`](https://github.com/ibm-hyper-protect/contract-cli) | Cross-platform CLI for automating contract generation and management from the terminal or CI/CD pipelines. |
 | [`terraform-provider-hpcr`](https://github.com/ibm-hyper-protect/terraform-provider-hpcr) | Terraform provider for declarative IBM Confidential Computing contract lifecycle management. |
+| [`ccco-provisioner`](https://github.com/ibm-hyper-protect/ccco-provisioner) | An Ansible-automated provisioning toolkit for deploying and managing Confidential Computing Containers Operator (CCCO) |
 
 ## Supported Platforms
 
