@@ -13,6 +13,12 @@ Welcome to the **IBM Confidential Computing** organization on GitHub — formerl
 | [`terraform-provider-hpcr`](https://github.com/ibm-hyper-protect/terraform-provider-hpcr) | Terraform provider for declarative IBM Confidential Computing contract lifecycle management. |
 | [`ccco-provisioner`](https://github.com/ibm-hyper-protect/ccco-provisioner) | An Ansible-automated provisioning toolkit for deploying and managing Confidential Computing Containers Operator (CCCO) |
 
+## Official Contract CLI Plugin
+
+| Platform | Latest Release | Description |
+|----------|---------------|-------------|
+| [**CCCO**](https://github.com/ibm-hyper-protect/contract-plugin-ccco) | [![Latest Release](https://img.shields.io/github/v/release/ibm-hyper-protect/contract-plugin-ccco?include_prereleases)](https://github.com/ibm-hyper-protect/contract-plugin-ccco/releases/latest) | For deploying IBM Confidential Computing Containers for Red Hat OpenShift Container Platform (CCCO). |
+
 ## Supported Platforms
 
 All projects support the following IBM Confidential Computing platforms:
